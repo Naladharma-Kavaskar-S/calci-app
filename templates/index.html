@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Web Calculator</title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 100px; background-color: #f8f9fa; }
+        h2 { color: #333; }
+        input[type=text] { width: 250px; height: 35px; font-size: 16px; text-align: right; padding: 5px; }
+        input[type=submit] { height: 40px; font-size: 16px; margin-left: 10px; background-color: #007bff; color: white; border: none; padding: 0 15px; border-radius: 5px; cursor: pointer; }
+        input[type=submit]:hover { background-color: #0056b3; }
+        .result { margin-top: 20px; font-size: 18px; color: #111; }
+    </style>
+</head>
+<body>
+    <h2>Simple Python Calculator</h2>
+    <form method="POST">
+        <input type="text" name="expression" placeholder="Enter calculation" value="{{ expression }}">
+        <input type="submit" value="Calculate">
+    </form>
+    {% if result != "" %}
+    <div class="result">
+        <strong>Result:</strong> {{ result }}
+    </div>
+    {% endif %}
+</body>
+</html>
